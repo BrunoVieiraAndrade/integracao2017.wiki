@@ -25,3 +25,56 @@
 3.4 Tecnologias de construção  
 3.5 Ferramentas de construção de software  
 
+
+14 - Mathematical Foundations 
+1. Set, Relations, Functions 
+1.1. Set Operations 
+1.2. Properties of Set
+1.3. Relation and Function
+2. Basic Logic 
+2.1. Propositional Logic
+2.2. Predicate Logic
+3. Proof Techniques 
+3.1. Methods of Proving Theorems 
+4. Basics of Counting
+5. Graphs and Trees
+5.1. Graphs
+5.2. Trees
+6. Discrete Probability
+7. Finite State Machines 
+8. Grammars
+8.1. Language Recognition
+9. Numerical Precision, Accuracy, and Errors
+10. Number Theory
+10.1. Divisibility 
+10.2. Prime Number, GCD
+11. Algebraic Structures
+11.1. Group 
+11.2. Rings
+
+
+15 - Engineering Foundations 
+1. Empirical Methods and Experimental Techniques
+1.1. Designed Experiment 
+1.2. Observational Study
+1.3. Retrospective Study 
+2. Statistical Analysis 
+2.1. Unit of Analysis (Sampling Units), Population, and Sample 
+2.2. Concepts of Correlation and Regression 
+3. Measurement
+3.1. Levels (Scales) of Measurement 
+3.2. Direct and Derived Measures 
+3.3. Reliability and Validity
+3.4. Assessing Reliability
+4. Engineering Design 
+4.1. Engineering Design in Engineering Education
+4.2. Design as a Problem Solving Activity
+4.3. Steps Involved in Engineering Design
+5. Modeling, Simulation, and Prototyping 
+5.1. Modeling 
+5.2. Simulation 
+5.3. Prototyping 
+6. Standards 
+7. Root Cause Analysis 
+7.1. Techniques for Conducting Root Cause Analysis
+
