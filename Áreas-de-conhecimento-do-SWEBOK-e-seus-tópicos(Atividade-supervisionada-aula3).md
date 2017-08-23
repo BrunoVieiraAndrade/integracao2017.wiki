@@ -18,3 +18,10 @@
 2.7 Estratégias e métodos de design de software  
 2.8 Ferramentas de design de software
 
+3 - Construção de software  
+3.1 Fundamentos de construção de software  
+3.2 Gerenciamento de construção  
+3.3 Considerações práticas  
+3.4 Tecnologias de construção  
+3.5 Ferramentas de construção de software  
+
