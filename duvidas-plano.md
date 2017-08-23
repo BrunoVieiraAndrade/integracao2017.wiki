@@ -5,3 +5,5 @@ Alexandre José Messias de Lara - No item 5 do documento Conhecendo o Bacharelad
 Christiano Teixeira de Matos - Não se aplica!
 
 Fernando Henrique Coimbra Afonso - Não se aplica!
+
+Everton José dos Santos - Não se aplica!
