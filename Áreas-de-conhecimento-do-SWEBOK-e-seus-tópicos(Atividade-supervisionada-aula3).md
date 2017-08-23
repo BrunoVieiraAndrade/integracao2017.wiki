@@ -26,55 +26,55 @@
 3.5 Ferramentas de construção de software  
 
 
-14 - Mathematical Foundations 
-14.1. Set, Relations, Functions 
-14.1.1. Set Operations 
-14.1.2. Properties of Set
-14.1.3. Relation and Function
-14.2. Basic Logic 
-14.2.1. Propositional Logic
-14.2.2. Predicate Logic
-14.3. Proof Techniques 
-14.3.1. Methods of Proving Theorems 
-14.4. Basics of Counting
-14.5. Graphs and Trees
-14.5.1. Graphs
-14.5.2. Trees
-14.6. Discrete Probability
-14.7. Finite State Machines 
-14.8. Grammars
-14.8.1. Language Recognition
-14.9. Numerical Precision, Accuracy, and Errors
-14.10. Number Theory
-14.10.1. Divisibility 
-14.10.2. Prime Number, GCD
-14.11. Algebraic Structures
-14.11.1. Group 
-14.11.2. Rings
+14 - Mathematical Foundations  
+14.1 Set, Relations, Functions  
+14.1.1 Set Operations  
+14.1.2 Properties of Set  
+14.1.3 Relation and Function  
+14.2 Basic Logic  
+14.2.1 Propositional Logic  
+14.2.2 Predicate Logic  
+14.3 Proof Techniques  
+14.3.1 Methods of Proving Theorems  
+14.4 Basics of Counting  
+14.5 Graphs and Trees  
+14.5.1 Graphs  
+14.5.2 Trees  
+14.6 Discrete Probability  
+14.7 Finite State Machines  
+14.8 Grammars  
+14.8.1 Language Recognition  
+14.9 Numerical Precision, Accuracy, and Errors  
+14.10 Number Theory  
+14.10.1 Divisibility 
+14.10.2 Prime Number, GCD  
+14.11 Algebraic Structures  
+14.11.1 Group  
+14.11.2 Rings  
 
 
-15 - Engineering Foundations 
-15.1. Empirical Methods and Experimental Techniques
-15.1.1. Designed Experiment 
-15.1.2. Observational Study
-15.1.3. Retrospective Study 
-15.2. Statistical Analysis 
-15.2.1. Unit of Analysis (Sampling Units), Population, and Sample 
-15.2.2. Concepts of Correlation and Regression 
-15.3. Measurement
-15.3.1. Levels (Scales) of Measurement 
-15.3.2. Direct and Derived Measures 
-15.3.3. Reliability and Validity
-15.3.4. Assessing Reliability
-15.4. Engineering Design 
-15.4.1. Engineering Design in Engineering Education
-15.4.2. Design as a Problem Solving Activity
-15.4.3. Steps Involved in Engineering Design
-15.5. Modeling, Simulation, and Prototyping 
-15.5.1. Modeling 
-15.5.2. Simulation 
-15.5.3. Prototyping 
-15.6. Standards 
-15.7. Root Cause Analysis 
-15.7.1. Techniques for Conducting Root Cause Analysis
+15 - Engineering Foundations  
+15.1. Empirical Methods and Experimental Techniques  
+15.1.1. Designed Experiment  
+15.1.2. Observational Study  
+15.1.3. Retrospective Study  
+15.2. Statistical Analysis  
+15.2.1. Unit of Analysis (Sampling Units), Population, and Sample  
+15.2.2. Concepts of Correlation and Regression  
+15.3. Measurement  
+15.3.1. Levels (Scales) of Measurement  
+15.3.2. Direct and Derived Measures  
+15.3.3. Reliability and Validity  
+15.3.4. Assessing Reliability  
+15.4. Engineering Design  
+15.4.1. Engineering Design in Engineering Education  
+15.4.2. Design as a Problem Solving Activity  
+15.4.3. Steps Involved in Engineering Design  
+15.5. Modeling, Simulation, and Prototyping  
+15.5.1. Modeling  
+15.5.2. Simulation  
+15.5.3. Prototyping  
+15.6. Standards  
+15.7. Root Cause Analysis  
+15.7.1. Techniques for Conducting Root Cause Analysis  
 
