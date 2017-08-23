@@ -1,14 +1,14 @@
 Atividade supervisionada da Aula 2
 
 
-Engenharia de Software - Integração de Aplicações 1
-Docente: Prof. Fábio Nogueira de Lucena
-Discentes: 
-Alexandre José Messias de Lara [201206315]
-Bruno Vieira Andrade [201202252]
-Christiano Teixeira de Matos [201108175]
-Everton José dos Santos [201301550]
-Fernando Henrique Coimbra Afonso [110315]
+Engenharia de Software - Integração de Aplicações 1  
+Docente: Prof. Fábio Nogueira de Lucena  
+Discentes:  
+Alexandre José Messias de Lara [201206315]  
+Bruno Vieira Andrade [201202252]  
+Christiano Teixeira de Matos [201108175]  
+Everton José dos Santos [201301550]  
+Fernando Henrique Coimbra Afonso [110315]  
 
 
 ÁREAS DE CONHECIMENTO DA ENGENHARIA DE SOFTWARE
