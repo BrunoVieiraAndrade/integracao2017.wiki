@@ -21,11 +21,11 @@ Projeto de Software é a área de conhecimento do ciclo de vida da Engenharia de
 3. Construção de Software
 A área de conhecimento de Construção de Software é a criação detalhada do software através de uma combinação de codificação, verificação e testes. A Construção de Software está vinculada a todos as áreas de conhecimentos que integram a Engenharia de Software, mas está fortemente vinculada ao Projeto de Software e Teste de Software, pois o processo de construção de Software envolve um projeto e teste de software significativo.
 
-7. Gestão de Engenharia de Software
-Engenharia de Software segundo o SWEBOK pode ser definido como a disciplina que gerencia as atividades, como planejamento, coordenação, medição, monitoramento, controle e relatórios que bem gerenciadas garanti que os produtos de software e os serviços de engenharia de software sejam entregues de forma eficiente e efetiva, atingindo a satisfação das partes interessadas. 
+4. Teste de Software
+Área de conhecimento que consiste na verificação dinâmica de que um programa fornece comportamentos esperados em um conjunto finito de casos de teste, adequadamente, selecionados a partir  do domínio de execução  geralmente infinito. As palavras dinâmica, esperado, finito e selecionado fazem parte das questões chaves da área de conhecimento de Teste de Software.
 
-8. Processo de Engenharia de Software
-Consiste em um conjunto de atividades inter-relacionadas que transformam um ou mais insumos em resultados ao mesmo tempo em que consomem recursos para realizar a transformação. Nesta área de conhecimento (KA), os processos de engenharia de software estão preocupados com as atividades de trabalho realizadas por engenheiros de software para desenvolver, manter e operar software, como requisitos, projeto, construção, teste, gerenciamento de configuração e outros processos de engenharia de software.
+5. Manutenção de Software
+A área de Manutenção de Software tem como finalidade manter o produto de software. Essa fase de manter o software geralmente ocorre no período de garantia do ou no suporte pós-implementação, mas as atividades de manutenção ocorrem mais cedo. O produto de software é resultado de grandes esforços para que satisfaça os requisitos dos usuários. Em virtude disso o software deve mudar ou evoluir, pois os usuários podem sempre querer algo novo, ou até mesmo apresentar algum defeito apresentado após a execução do software. 
 
-9. Métodos e Modelos de Engenharia de Software
-Com o intuito de sistematizar a engenharia de software essa área de conhecimento impõem estruturas com o objetivo de tornar atividades da engenharia de software mais bem sucedidas. Os métodos usa uma abordagem à especificação sistemática, projeto, construção, teste e verificação de software, em quanto os modelos fornece uma abordagem para resolução de problemas.
+6. Gerência de Configuração de Software
+A gerência de configuração de software é a área de conhecimento que identifica a configuração de um sistema em momentos distintos, com o objetivo de controlar sistematicamente as mudanças na configuração e manter a integridade e rastreabilidade da configuração ao longo do ciclo de vida do sistema.
