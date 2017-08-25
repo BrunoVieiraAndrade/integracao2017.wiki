@@ -98,11 +98,9 @@
 11.3.3 Comunicação em grupo  
 11.3.4 Habilidades de apresentação  
 
-12 - Fundamentos da economia da Engenharia de Software 
+12 - Fundamentos da economia da Engenharia de Software
 12.1  Fincânceiro 
-
 12.1.1  Contabilidade
-
 12.1.2  Controle
 12.1.3  Fluxo de caixa
 12.1.4  Processo de tomada de decisão
@@ -153,7 +151,6 @@
 12.5.2  Economia livre de fricção
 12.5.3  Ecossistemas
 12.5.4  Deslocalização e Terceirazação 
-
 13 - Fundamentos da Computação 
 13.1    Técnicas de solução de problemas
 13.1.1  Definição de solução de problema
@@ -243,6 +240,7 @@
 13.17.4 Teste de segurança de software
 13.17.5 Construir segurança dentro do processo de engenharia de software
 13.17.6 Diretrizes de segurança de software
+
 14 - Fundamentos Matematicos
 14.1 Configurações, Relações, Funções  
 14.1.1 Configurando Operações  
