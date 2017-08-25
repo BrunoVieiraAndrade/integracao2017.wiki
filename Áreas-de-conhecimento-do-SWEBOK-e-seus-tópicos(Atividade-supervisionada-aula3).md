@@ -30,12 +30,27 @@
 - 7.1.1 Definição e negociação de requisitos  
 - 7.1.2 Análise de Viabilidade  
 - 7.1.3 Processo para revisão de requisitos  
+
 7.2 Planejamento do Projeto de Software  
+
 - 7.2.1 Plano de Processo  
 - 7.2.2 Definição de entregáveis  
 - 7.2.3 Esforço, Cronograma, e Estimativa de Custo  
-- 7.2.4 Alocação de Recursos
-7.3 Promulgação de Projetos de Software  
+- 7.2.4 Alocação de Recursos  
+- 7.2.5 Gestão de Riscos  
+- 7.2.6 Gestão de qualidade   
+- 7.2.7. Gestão do planejamento  
+  
+
+7.3 Publicação de Projetos de Software  
+
+- 7.3.1 Implementação dos planos  
+- 7.3.2 Gestão de Aquisição e Contrato de Software  
+- 7.3.3 Implementação do processo de Medição  
+- 7.3.4 Processo de Monitoria  
+- 7.3.5 Processo de Controle  
+- 7.3.6 Reporte
+
 7.4 Revisão e Avaliação  
 7.5 Encerramento  
 7.6 Métricas de Engenharia de Software  
