@@ -98,14 +98,14 @@
 11.3.3 Comunicação em grupo  
 11.3.4 Habilidades de apresentação  
 
-12 - Fundamentos da economia da Engenharia de Software
-12.1  Fincânceiro 
-12.1.1  Contabilidade
-12.1.2  Controle
-12.1.3  Fluxo de caixa
-12.1.4  Processo de tomada de decisão
-12.1.5  Avaliação
-12.1.6  Inflação
+12 - Fundamentos da economia da Engenharia de Software  
+12.1  Fincânceiro   
+12.1.1  Contabilidade  
+12.1.2  Controle  
+12.1.3  Fluxo de caixa  
+12.1.4  Processo de tomada de decisão  
+12.1.5  Avaliação  
+12.1.6  Inflação  
 12.1.7  Depreciação 
 12.1.8  Tributação
 12.1.9  Valor do tempo em dinheiro 
