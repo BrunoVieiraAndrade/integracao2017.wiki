@@ -98,6 +98,149 @@
 11.3.3 Comunicação em grupo  
 11.3.4 Habilidades de apresentação  
 
+12 - Fundamentos da economia da Engenharia de Software
+12.1  Fincânceiro 
+12.1.1  Contabilidade
+12.1.2  Controle
+12.1.3  Fluxo de caixa
+12.1.4  Processo de tomada de decisão
+12.1.5  Avaliação
+12.1.6  Inflação
+12.1.7  Depreciação 
+12.1.8  Tributação
+12.1.9  Valor do tempo em dinheiro 
+12.1.10 Eficiência
+12.1.11 Eficácia
+12.1.12 Produtividade
+12.2  Ciclo de vida da economia 
+12.2.1  Produto
+12.2.2  Projeto
+12.2.3  Programa
+12.2.4  Portifólio 
+12.2.5  Ciclo de vida do produto
+12.2.6  Ciclo de vida do projeto
+12.2.7  Propostas 
+12.2.8  Decisão de investimento
+12.2.9  Horizonte de planejamento
+12.2.10 Preço 
+12.2.11 Custo
+12.2.12 Metricas de performace 
+12.2.13 Gerenciamento de Valor Ganhos
+12.2.14 Decisões de rescisões 
+12.2.15 Decisões de substituição e aposentadoria
+12.3  Risco e Incerteza
+12.3.1  Objetivos, estimativas e planos
+12.3.2  Técnicas de estimativa
+12.3.3  Abordando a Incerteza
+12.3.4  Priorização 
+12.3.5  Decisões sob risco 
+12.3.6  Decisões sob incerteza
+12.4  Métodos de análise econômica
+12.4.1  Análise de decisões com fins lucrativos
+12.4.2  Taxa mínima de retorno aceitável
+12.4.3  Retorno do investimento
+12.4.4  Retorno do capital empregado
+12.4.5  Análise de custo-beneficio 
+12.4.6  Análise de custo efetivo
+12.4.7  Análise de equilíbrio
+12.4.8  Caso de Negócio 
+12.4.9  Avaliação de atributo múltiplo
+12.4.10 Análise de otimização
+12.5  Considerações práticas
+12.5.1  O princípio "bom o suficiente"
+12.5.2  Economia livre de fricção
+12.5.3  Ecossistemas
+12.5.4  Deslocalização e Terceirazação 
+
+13 - Fundamentos da Computação 
+13.1    Técnicas de solução de problemas
+13.1.1  Definição de solução de problema
+13.1.2  Formular o problema real
+13.1.3  Analisar o problema
+13.1.4  Elaborar estratégia de busca de solução
+13.1.5  Solucionar o problema utilizando programas
+13.2 Abstração
+13.2.1  Níveis de abstração
+13.2.2  Encapsulamento
+13.2.3  Hierarquia
+13.2.4  Alternar abstrações
+13.3 Fundamentos de programação
+13.3.1  O Processo de programação
+13.3.2  Paradigmas de programação
+13.4 Conceitos básicos de linguagem de programação
+13.4.1  Visão geral de linguagem de programação
+13.4.2  Sintáxe e semântica das linguagens de programação
+13.4.3  Linguagens de programação de baixo nível
+13.4.4  Linguagens de programação de alto nível
+13.4.5  Linguagens de programação Declarativas vs Imperativas
+13.5 Técnicas e ferramentas de debugging
+13.5.1  Tipos de erro
+13.5.2  Técnicas de debugging
+13.5.3  Ferramentas de debugging
+13.6 Estrutura de dados e representação
+13.6.1  Visão geral de estrutura de dados
+13.6.2  Tipos de estruturas de dados
+13.6.3  Operações em estruturas de dados
+13.7 Algoritmos e complexidade
+13.7.1  Visão geral de algoritmos
+13.7.2  Atributos de algoritmos
+13.7.3  Análise de algoritmos
+13.7.4  Estratégias de elaboração de algoritmos
+13.7.5  Estratégias de análise de algoritmos
+13.8 Conceitos básicos de sistema
+13.8.1  Propriedades de sistema emergente
+13.8.2  Engenharia de sistemas
+13.8.3  Visão geral de um sistema computacional
+13.9 Organização computacional
+13.9.1  Visão geral de organização computacional
+13.9.2  Sistemas digitais
+13.9.3  Lógica digital
+13.9.4  Expressão computacional de dados
+13.9.5  A Unidade de processamento de dados CPU
+13.9.6  Organização da memória do sistema
+13.9.7  Entrada e saída
+13.10 Conceitos básicos de compilador
+13.10.1 Visão geral de compiladores / Interpretadores
+13.10.2 Interpretação e compilação
+13.10.3 O processo de compilação
+13.11 Conceitos de sistemas operacionais
+13.11.1 Visão geral de sistemas operacionais
+13.11.2 Tarefas de um sistema operacional
+13.11.3 Abstrações de sistemas operacionais
+13.11.4 Classificação de sistemas operacionais
+13.12 Conceitos básicos de banco de dados e gerência de dados
+13.12.1 Entidade e esquema
+13.12.2 Sistema de gerenciamento de banco de dados (SGBD)
+13.12.3 Linguagem de banco de dados
+13.12.4 Tarefas dos pacotes de SGBD
+13.12.5 Gerenciamento de dados
+13.12.6 Mineração de dados
+13.13 Conceitos básicos de redes de comunicação
+13.13.1 Tipos de redes
+13.13.2 Componentes básicos de uma rede
+13.13.3 Protocolos e padrões de rede
+13.13.4 A internet
+13.13.5 Internet das coisas
+13.13.6 Rede privada virtual (VPN)
+13.14 Computação paralela e distribuida
+13.14.1 Visão geral de computação paralela e distribuida
+13.14.2 Diferença entre computação paralela e computação distribuida
+13.14.3 Modelos de computação paralela e computação distribuida
+13.14.4 Principais questões em computação distribuida
+13.15 Fatores básicos do usuário (Verificar se é a tradução mais adequada)
+13.15.1 Entrada e saída
+13.15.2 Mensagens de erro
+13.15.3 Robustes de software
+13.16 Fatores básicos do desenvolvedor (Verificar se é a tradução masi adequada)
+13.16.1 Estrutura
+13.16.2 Comentários
+13.17 Desenvolvimento de software seguro e Manutenção
+13.17.1 Requisitos de segurança de software
+13.17.2 Design de segurança de software
+13.17.3 Construção de segurança de software
+13.17.4 Teste de segurança de software
+13.17.5 Construir segurança dentro do processo de engenharia de software
+13.17.6 Diretrizes de segurança de software
 14 - Fundamentos Matematicos
 14.1 Configurações, Relações, Funções  
 14.1.1 Configurando Operações  
