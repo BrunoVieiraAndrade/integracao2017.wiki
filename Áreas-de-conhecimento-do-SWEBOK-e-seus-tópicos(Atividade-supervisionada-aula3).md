@@ -42,22 +42,22 @@
 7.7 Ferramentas para Gestão de Engenharia de Software  
 
 10 - Qualidade
-10.1 Fundamentos de qualidade de software
-10.1.1 Cultura e ética na engenharia de software
-10.1.2 Custo e valor da qualidade
-10.1.3 Modelos e características de qualidade
-10.1.4 Melhoria da qualidade de software
-10.1.5 Segurança
-10.2 Processo de gerenciamento de qualidade de software
-10.2.1 Garantia da qualidade de software
-10.2.2 Verificação e validação
-10.2.3 Revisões e auditorias
-10.3 Considerações práticas
-10.3.1 Requisitos de qualidade de software
-10.3.2 Caracterização de defeito
-10.3.3 Técnicas de gerenciamento da qualidade de software
-10.3.4 Métricas de qualidade 
-10.4 Ferramentas de qualidade de sofware
+|-10.1 Fundamentos de qualidade de software
+|-10.1.1 Cultura e ética na engenharia de software
+|-10.1.2 Custo e valor da qualidade
+|-10.1.3 Modelos e características de qualidade
+|-10.1.4 Melhoria da qualidade de software
+|-10.1.5 Segurança
+|-10.2 Processo de gerenciamento de qualidade de software
+|-10.2.1 Garantia da qualidade de software
+|-10.2.2 Verificação e validação
+|-10.2.3 Revisões e auditorias
+|-10.3 Considerações práticas
+|-10.3.1 Requisitos de qualidade de software
+|-10.3.2 Caracterização de defeito
+|-10.3.3 Técnicas de gerenciamento da qualidade de software
+|-10.3.4 Métricas de qualidade 
+|-10.4 Ferramentas de qualidade de sofware
 
 11 - Práticas profissionais de engenharia de software
 11.1 Profissionalismo
