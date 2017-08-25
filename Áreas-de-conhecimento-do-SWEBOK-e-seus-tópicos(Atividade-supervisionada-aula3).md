@@ -41,47 +41,47 @@
 7.6 Métricas de Engenharia de Software  
 7.7 Ferramentas para Gestão de Engenharia de Software  
 
-10 - Qualidade
-|-10.1 Fundamentos de qualidade de software
-|-10.1.1 Cultura e ética na engenharia de software
-|-10.1.2 Custo e valor da qualidade
-|-10.1.3 Modelos e características de qualidade
-|-10.1.4 Melhoria da qualidade de software
-|-10.1.5 Segurança
-|-10.2 Processo de gerenciamento de qualidade de software
-|-10.2.1 Garantia da qualidade de software
-|-10.2.2 Verificação e validação
-|-10.2.3 Revisões e auditorias
-|-10.3 Considerações práticas
-|-10.3.1 Requisitos de qualidade de software
-|-10.3.2 Caracterização de defeito
-|-10.3.3 Técnicas de gerenciamento da qualidade de software
-|-10.3.4 Métricas de qualidade 
-|-10.4 Ferramentas de qualidade de sofware
+10 - Qualidade  
+10.1 Fundamentos de qualidade de software  
+10.1.1 Cultura e ética na engenharia de software  
+10.1.2 Custo e valor da qualidade  
+10.1.3 Modelos e características de qualidade  
+10.1.4 Melhoria da qualidade de software  
+10.1.5 Segurança  
+10.2 Processo de gerenciamento de qualidade de software  
+10.2.1 Garantia da qualidade de software  
+10.2.2 Verificação e validação  
+10.2.3 Revisões e auditorias  
+10.3 Considerações práticas  
+10.3.1 Requisitos de qualidade de software  
+10.3.2 Caracterização de defeito  
+10.3.3 Técnicas de gerenciamento da qualidade de software  
+10.3.4 Métricas de qualidade   
+10.4 Ferramentas de qualidade de sofware  
 
-11 - Práticas profissionais de engenharia de software
-11.1 Profissionalismo
-11.1.1 Comprovação, certificação e licenciamento
-11.1.2 Código de ética e conduta profissional
-11.1.3 Natureza e papel das sociedades profissionais
-11.1.4 Natureza e papel dos padrões de engenharia de software
-11.1.5 Impacto social do software
-11.1.6 Contratos de empregados
-11.1.7 Questões legais
-11.1.8 Documentação
-11.1.9 Tradeoff
-11.2 Dinâmicas de grupo e psicologia
-11.2.1 Dinâmicas de trabalho em grupo
-11.2.2 Cognição individual
-11.2.3 Abordagem com problema de complexidade
-11.2.4 Interação com stakeholders
-11.2.5 Abordagem com incerteza e ambiguidade
-11.2.6 Abordagem com ambientes multiculturais
-11.3 Habilidades de comunicação
-11.3.1 Ler, entender e resumir 
-11.3.2 Escrever
-11.3.3 Comunicação em grupo
-11.3.4 Habilidades de apresentação
+11 - Práticas profissionais de engenharia de software  
+11.1 Profissionalismo  
+11.1.1 Comprovação, certificação e licenciamento  
+11.1.2 Código de ética e conduta profissional  
+11.1.3 Natureza e papel das sociedades profissionais  
+11.1.4 Natureza e papel dos padrões de engenharia de software  
+11.1.5 Impacto social do software  
+11.1.6 Contratos de empregados  
+11.1.7 Questões legais  
+11.1.8 Documentação  
+11.1.9 Tradeoff  
+11.2 Dinâmicas de grupo e psicologia  
+11.2.1 Dinâmicas de trabalho em grupo  
+11.2.2 Cognição individual  
+11.2.3 Abordagem com problema de complexidade  
+11.2.4 Interação com stakeholders  
+11.2.5 Abordagem com incerteza e ambiguidade  
+11.2.6 Abordagem com ambientes multiculturais  
+11.3 Habilidades de comunicação  
+11.3.1 Ler, entender e resumir   
+11.3.2 Escrever  
+11.3.3 Comunicação em grupo  
+11.3.4 Habilidades de apresentação  
 
 14 - Fundamentos Matematicos
 14.1 Configurações, Relações, Funções  
