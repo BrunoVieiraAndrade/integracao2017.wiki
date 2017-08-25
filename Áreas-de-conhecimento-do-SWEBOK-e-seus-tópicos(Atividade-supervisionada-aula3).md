@@ -98,7 +98,7 @@
 11.3.3 Comunicação em grupo  
 11.3.4 Habilidades de apresentação  
 
-12 - **Fundamentos da economia da Engenharia de Software ** 
+12 - **Fundamentos da economia da Engenharia de Software**      
 12.1  Fincânceiro   
 12.1.1  Contabilidade  
 12.1.2  Controle  
