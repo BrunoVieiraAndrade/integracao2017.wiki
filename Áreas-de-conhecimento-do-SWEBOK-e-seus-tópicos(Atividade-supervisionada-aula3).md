@@ -98,7 +98,7 @@
 11.3.3 Comunicação em grupo  
 11.3.4 Habilidades de apresentação  
 
-12 - Fundamentos da economia da Engenharia de Software  
+12 - **Fundamentos da economia da Engenharia de Software ** 
 12.1  Fincânceiro   
 12.1.1  Contabilidade  
 12.1.2  Controle  
@@ -151,7 +151,7 @@
 12.5.2  Economia livre de fricção   
 12.5.3  Ecossistemas    
 12.5.4  Deslocalização e Terceirazação    
-13 - *Fundamentos da Computação*   
+13 - **Fundamentos da Computação**  
 13.1    Técnicas de solução de problemas    
 13.1.1  Definição de solução de problema   
 13.1.2  Formular o problema real    
