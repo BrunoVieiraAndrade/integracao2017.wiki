@@ -4,6 +4,10 @@ Planejamento preliminar da proposta de solução para execução das etapas de d
 ## Estratégia preliminar
 Nesta seção encontra-se a estratégia preliminar de desenvolvimento do software:
 
+Problema: Usuário digita o nome de um tópico do SWEBOK, e espera que a aplicação retorne as disciplinas do curso de engenharia de software (Conforme projeto pedagógico de curso) relacionadas com esse tópico.
+
+Estratégia preliminar: A ideia é utilizar JavaScript objects na forma de um dicionário do tipo (Key, value), onde a key é um padrão de uma expressão regular e o value é uma lista de disciplinas relacionadas com a chave em questão. Vamos colocar um exemplo para ilustrar melhor a ideia.
+
 Vamos adotar apenas os seguintes conjuntos de Tópicos com disciplinas relacionadas para nosso exemplo:  
 Tópico - Requisitos de Software: Disciplinas: Requisitos de Software  
 Tópico - Construção de Software: Disciplinas: Introdução a programação, Algoritmos e estruturas de dados, Programação Orientada a Objetos, Construção de Software  
