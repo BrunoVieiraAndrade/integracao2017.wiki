@@ -393,31 +393,52 @@
 13.17.5 Construir segurança dentro do processo de engenharia de software    
 13.17.6 Diretrizes de segurança de software     
 
-14 - Fundamentos Matematicos
+
+
+
+8.2 Ciclo de vida do Software  
+
+**14 - Fundamentos Matemáticos**
+
 14.1 Configurações, Relações, Funções  
-14.1.1 Configurando Operações  
-14.1.2 Propriedades de Configurações  
-14.1.3 Relações e Funções  
+
+- 14.1.1 Configurando Operações  
+- 14.1.2 Propriedades de Configurações  
+- 14.1.3 Relações e Funções 
+ 
 14.2 Logica Basica  
-14.2.1 Logica Proposicional  
-14.2.2 Logica de Predicado  
+
+- 14.2.1 Logica Proposicional  
+- 14.2.2 Logica de Predicado  
+
 14.3 Técnicas de Resistências  
-14.3.1 Métodos provenientes de teoremas  
+
+- 14.3.1 Métodos provenientes de teoremas 
+ 
 14.4 Básicos de contatos  
+
 14.5 Gráficos e Arvores  
-14.5.1 Graficos  
-14.5.2 Arvores  
-14.6 Probabilidade Discreta  
+
+- 14.5.1 Graficos  
+- 14.5.2 Arvores  
+
+14.6 Probabilidade Discreta
+  
 14.7 Maquinas de estado final  
+
 14.8 Grammars  
-14.8.1 Reconhecimento de linguagens  
+
+- 14.8.1 Reconhecimento de linguagens  
+
 14.9 Precisão Numérica, Acurácia, e Erros  
+
 14.10 Teoria Numerica  
-14.10.1 Divisibilidade 
-14.10.2 Numero Primo, GCD  
+- 14.10.1 Divisibilidade 
+- 14.10.2 Numero Primo, GCD  
+
 14.11 Estruturas Algebricas  
-14.11.1 Grupos  
-14.11.2 Aneis  
+- 14.11.1 Grupos  
+- 14.11.2 Aneis  
 
 
 15 - Fundamentos da Engenharia  
