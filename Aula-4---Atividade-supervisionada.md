@@ -7,7 +7,15 @@ Nesta seção encontra-se a estratégia preliminar de desenvolvimento do softwar
 Vamos adotar apenas os seguintes conjuntos de Tópicos com disciplinas relacionadas para nosso exemplo:  
 Tópico - Requisitos de Software: Disciplinas: Requisitos de Software  
 Tópico - Construção de Software: Disciplinas: Introdução a programação, Algoritmos e estruturas de dados, Programação Orientada a Objetos, Construção de Software  
-Tópico - Fundamentos da Computação: Disciplinas: Introdução a programação, Sistemas Operacionais, Redes de computadores  
+Tópico - Fundamentos da Computação: Disciplinas: Introdução a programação, Sistemas Operacionais, Redes de computadores   
+ 
+Agora digamos que o usuário digite na busca REQUISITOS DE SOFTWARE;  
+
+O algoritmo pega a palavra de busca;  
+
+É executado um foreach no dicionário e para cada iteração a palavra de busca é testada no padrão da expressão regular (Key do dicionário) utilizando RegExp.test().  
+Para cada retorno positivo do RegExp.test() é retornado a lista de disciplinas relacionadas com a palavra de busca.  
+
 
 ## Infraestrutura
 As ferramentas e bibliotecas utilizadas na solução estarão definidas aqui, assim como uma breve descrição das mesmas.
