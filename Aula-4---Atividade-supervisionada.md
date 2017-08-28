@@ -1,0 +1,30 @@
+## Descrição
+Planejamento preliminar da proposta de solução para execução das etapas de desenvolvimento do software requerido na disciplina.
+
+## Estratégia preliminar
+Nesta seção encontra-se a estratégia preliminar de desenvolvimento do software:
+
+## Infraestrutura
+As ferramentas e bibliotecas utilizadas na solução estarão definidas aqui, assim como uma breve descrição das mesmas.
+
+### Github
+Um repositório de controle de versão na web usado para hospedar o código do software em desenvolvimento.
+
+### Github Pages
+Um serviço na web que oferece a plataforma para hospedagem de sites pessoais ou para projetos diretamente no Github. É principalmente voltado para a criação de sites estáticos, porém é possível torná-los dinâmicos com a utilização de serviços externos.
+
+### SmartGit
+Uma ferramenta que fornece uma interface gráfica para repositórios Git com suporte a Windows, Mac e Linux, evitando a necessidade de invocar comandos através do console.
+
+### WebStorm
+Ambiente de Desenvolvimento Integrado (IDE) voltado para web com suporte a diversas tecnologias como JavaScript, HTML, CSS.
+
+### jQuery
+Biblioteca JavaScript para simplificar o processo de desenvolvimento com JavaScript.
+
+### Materialize
+Framework CSS moderno e responsivo baseado nos princípios do Material Design da Google.
+
+### Bootstrap
+Biblioteca de HTML, CSS e JavaScript voltado para o desenvolvimento de projetos responsivos e com suporte a dispositivos móveis.
+
