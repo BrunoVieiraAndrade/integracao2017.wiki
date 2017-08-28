@@ -4,10 +4,10 @@ Planejamento preliminar da proposta de solução para execução das etapas de d
 ## Estratégia preliminar
 Nesta seção encontra-se a estratégia preliminar de desenvolvimento do software:
 
-Vamos adotar apenas os seguintes conjuntos de Tópicos com disciplinas relacionadas para nosso exemplo:
-Tópico - Requisitos de Software: Disciplinas: Requisitos de Software
-Tópico - Construção de Software: Disciplinas: Introdução a programação, Algoritmos e estruturas de dados, Programação Orientada a Objetos, Construção de Software
-Tópico - Fundamentos da Computação: Disciplinas: Introdução a programação, Sistemas Operacionais, Redes de computadores
+Vamos adotar apenas os seguintes conjuntos de Tópicos com disciplinas relacionadas para nosso exemplo:  
+Tópico - Requisitos de Software: Disciplinas: Requisitos de Software  
+Tópico - Construção de Software: Disciplinas: Introdução a programação, Algoritmos e estruturas de dados, Programação Orientada a Objetos, Construção de Software  
+Tópico - Fundamentos da Computação: Disciplinas: Introdução a programação, Sistemas Operacionais, Redes de computadores  
 
 ## Infraestrutura
 As ferramentas e bibliotecas utilizadas na solução estarão definidas aqui, assim como uma breve descrição das mesmas.
