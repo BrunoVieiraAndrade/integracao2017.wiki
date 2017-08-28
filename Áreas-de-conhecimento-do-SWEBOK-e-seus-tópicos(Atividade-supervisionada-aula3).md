@@ -25,6 +25,83 @@
 3.4 Tecnologias de construção  
 3.5 Ferramentas de construção de software  
 
+4 - Teste de Software
+1. Fundamentos de Teste de Software
+- 1.1.Terminologia relacionada a teste
+- 1.2. Problemas-chave
+- 1.3. Relação de Testes com outras Atividades
+2. Níveis de Teste
+- 2.1. O alvo de Teste
+- 2.2. Objetivos de Teste
+3. Técnicas de teste
+- 3.1. Baseado na Experiência e Intuição do Engenheiro de Software
+- 3.2. Técnicas baseadas no domínio de entrada
+- 3.3. Técnicas baseadas em código
+- 3.4. Técnicas baseadas em falhas
+- 3.5. Técnicas baseadas em uso
+- 3.6. Técnicas de teste baseadas em modelos
+- 3.7. Técnicas baseadas na natureza da aplicação 
+- 3.8. Seleção e combinação de técnicas
+4. Medições relacionadas a teste
+- 4.1. Avaliação do Programa em Teste
+- 4.2. Avaliação dos testes realizados
+5. Processo de Teste 
+- 5.1. Considerações Práticas
+- 5.2. Atividades de teste
+6. Ferramentas de teste de software
+- 6.1. Suporte a ferramentas de teste
+- 6.2.Categorias de ferramentas
+
+5 - Manutenção do Software
+1. Fundamentos de Manutenção de Software
+- 1.1. Definições e terminologia
+- 1.2. Natureza da manutenção
+- 1.3. Necessidade de Manutenção
+- 1.4. Maioria dos custos de manutenção
+- 1.5. Evolução do software
+- 1.6. Categorias de manutenção
+2. Problemas importantes na manutenção do software
+- 2.1. Questões técnicas
+- 2.2. Problemas de gerenciamento
+- 2.3. Estimativa de custo de manutenção
+- 2.4. Medição de manutenção do software
+3. Processo de manutenção
+- 3.1. Processos de manutenção
+- 3.2. Atividades de manutenção
+4. Técnicas de manutenção
+- 4.1. Compreensão do Programa
+- 4.2. Reengenharia
+- 4.3. Engenharia Reversa
+- 4.4. Migração
+- 4.5. Aposentadoria
+5. Ferramentas de manutenção de software
+
+6 - Gerenciamento de Configuração de Software
+1. Gerenciamento do Processo SCM
+- 1.1. Contexto organizacional para SCM
+- 1.2. Restrições e orientação para o processo SCM
+- 1.3. Planejando o SCM
+- 1.4. Plano SCM
+- 1.5. Vigilância do Gerenciamento de Configuração de Software
+2. Identificação da Configuração do Software
+- 2.1. Identificando itens a serem controlados
+- 2.2. Biblioteca de Software
+3. Controle de Configuração de Software
+- 3.1. Solicitando, avaliando e aprovando alterações de software
+- 3.2. Implementando Alterações de Software
+- 3.3. Desvios e renúncias
+4. Contabilidade de Status da Configuração de Software
+- 4.1. Informações de Status da Configuração do Software
+- 4.2. Relatório de Status da Configuração do Software
+5. Auditoria de Configuração de Software
+- 5.1. Auditoria de Configuração Funcional do Software
+- 5.2. Auditoria de Configuração Física do Software
+- 5.3. Auditorias em processo de uma linha de base do software
+- 6. Gerenciamento e entrega de versão de software
+- 6.1. Edifício de software
+- 6.2. Gerenciamento de Lançamento de Software
+- 7. Ferramentas de Gerenciamento de Configuração de Software
+
 7 - Gestão de Engenharia de Software  
 7.1 Iniciação e definição de escopo  
 - 7.1.1 Definição e negociação de requisitos  
