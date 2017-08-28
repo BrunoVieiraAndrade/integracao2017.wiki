@@ -13,10 +13,10 @@ Tópico - Requisitos de Software: Disciplinas: Requisitos de Software
 Tópico - Construção de Software: Disciplinas: Introdução a programação, Algoritmos e estruturas de dados, Programação Orientada a Objetos, Construção de Software  
 Tópico - Fundamentos da Computação: Disciplinas: Introdução a programação, Sistemas Operacionais, Redes de computadores   
 
-Nosso dicionário estará preenchido da seguinte maneira:
-var dicionario = {“(requisit)+”: {“Requisito de Software”}, 
-   “(construç)+”: {“Introdução a programação”, “Algoritmos e estrutura de dados”, “Programação Orientada a objetos”, “Construção de Software”},
-    “(computaç)+”: {“Introdução a programação”, “Sistemas Operacionais”, “Redes de computadores”}}  
+Nosso dicionário estará preenchido da seguinte maneira:  
+var dicionario = {“(requisit)+”: {“Requisito de Software”},   
+   “(construç)+”: {“Introdução a programação”, “Algoritmos e estrutura de dados”, “Programação Orientada a objetos”, “Construção de Software”},  
+    “(computaç)+”: {“Introdução a programação”, “Sistemas Operacionais”, “Redes de computadores”}}    
  
 Agora digamos que o usuário digite na busca REQUISITOS DE SOFTWARE;  
 
