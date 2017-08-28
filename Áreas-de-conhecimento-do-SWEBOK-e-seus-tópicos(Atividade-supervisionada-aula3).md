@@ -102,7 +102,7 @@
 - 6.2. Gerenciamento de Lançamento de Software
 - 7. Ferramentas de Gerenciamento de Configuração de Software
 
-7 - Gestão de Engenharia de Software  
+**7 - Gestão de Engenharia de Software**  
 7.1 Iniciação e definição de escopo  
 - 7.1.1 Definição e negociação de requisitos  
 - 7.1.2 Análise de Viabilidade  
@@ -121,17 +121,92 @@
 
 7.3 Publicação de Projetos de Software  
 
-- 7.3.1 Implementação dos planos  
-- 7.3.2 Gestão de Aquisição e Contrato de Software  
-- 7.3.3 Implementação do processo de Medição  
-- 7.3.4 Processo de Monitoria  
+- 7.3.1 Implementação dos planos   
+- 7.3.2 Gestão de Aquisição e Contrato de Software    
+- 7.3.3 Implementação do processo de Medição    
+- 7.3.4 Processo de Monitoria    
 - 7.3.5 Processo de Controle  
-- 7.3.6 Reporte
+- 7.3.6 Reporte  
 
 7.4 Revisão e Avaliação  
+
+- 7.4.1 Definição de satisfação dos requisitos  
+- 7.4.2 Revisão e Avaliação de perfomance  
+
 7.5 Encerramento  
+
+- 7.5.1 Definição de Encerramento  
+- 7.5.2 Atividades de Encerramento  
+
 7.6 Métricas de Engenharia de Software  
+
+- 7.6.1 Estabelecer e Sustentar medidas de comprometimento
+- 7.6.2 Planejar a Gestão de Métricas 
+- 7.6.3 Executar o processo de Métricas
+- 7.6.4 Avaliação de Métricas
+
 7.7 Ferramentas para Gestão de Engenharia de Software  
+
+**8 - Processo de Engenharia de Software** 
+
+8.1 Definição do Processo de Software  
+
+- 8.1.1 Gestão de Processo de Software   
+- 8.1.2 Infraestrutura de Processo de Software  
+
+8.2 Ciclo de vida do Software  
+
+- 8.2.1 Categorias de Processo de Software  
+- 8.2.2 Modelos de Ciclo de Vida de Software  
+- 8.2.3 Adaptação ao Processo de Software  
+- 8.2.4 Considerações Práticas  
+
+8.3 Avaliação e Melhoria de Processo de Software  
+
+- 8.3.1 Modelos de Avaliação de Processo de Software  
+- 8.3.2 Métodos de Avaliação de Processo de Software  
+- 8.3.3 Modelos de Melhoria de Processo de Software  
+- 8.3.4 Avaliação Contínua de Processo de Software 
+
+8.4 Medição de Software
+
+- 8.4.1 Medição de Produtos e Processos de Software  
+- 8.4.2 Resultados de Métricas de Qualidade  
+- 8.4.3 Modelos de Informação de Software  
+- 8.4.4 Técnicas de Medição de Processo de software  
+
+8.5 Ferramentas para o Processo de Engenharia de Software  
+
+**9 - Modelos e Métodos de Engenharia de Software** 
+
+9.1 Modelagem
+
+- 9.1.1 Princípios de Modelagem  
+- 9.1.2 Propriedades e Expressões de Modelos  
+- 9.1.3 Sintaxe, Semântica e Pragmatismo  
+- 9.1.4 Pré-condições, Pós-condições e invariantes  
+
+9.2 Tipos de Modelos
+
+- 9.2.1. Modelagem de informação  
+- 9.2.2 Modelagem de comportamento  
+- 9.2.3 Modelagem de Estrutura  
+
+9.3 Análise de Modelos  
+
+- 9.3.1 Análise de Completude  
+- 9.3.2 Análise de Consistência    
+- 9.3.3 Análise de Corretude   
+- 9.3.4 Rastrabilidade  
+- 9.3.5 Análise de Interação  
+
+9.4 Métodos de Engenharia de Software    
+
+- 9.4.1 Métodos Heurísticos  
+- 9.4.2 Métodos Formais 
+- 9.4.3 Métodos de Prototipação 
+- 9.4.4 Métodos Ágeis
+
 
 10 - Qualidade  
 10.1 Fundamentos de qualidade de software  
