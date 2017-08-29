@@ -23,7 +23,12 @@ Agora digamos que o usuário digite na busca REQUISITOS DE SOFTWARE;
 O algoritmo pega a palavra de busca;  
 
 É executado um foreach no dicionário e para cada iteração a palavra de busca é testada no padrão da expressão regular (Key do dicionário) utilizando RegExp.test().  
-Para cada retorno positivo do RegExp.test() é retornado a lista de disciplinas relacionadas com a palavra de busca.  
+Para cada retorno positivo do RegExp.test() é retornado a lista de disciplinas relacionadas com a palavra de busca.   
+
+Na palavra de busca do nosso exemplo seria retornada apenas uma disciplina “Requisito de Software”.  
+
+**IMPORTANTE:** Essa é uma ideia inicial. Ideias, alterações e/ou melhorias não só são bem vindas como é certo que acontecerão.  
+Essa estratégia contempla APENAS o problema da busca, não foi detalhada nenhuma estratégia para o resto da aplicação, como ela vai exibir as informações, layouts, etc.  
 
 
 ## Infraestrutura
