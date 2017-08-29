@@ -1,4 +1,5 @@
 1 - Requisitos de Software  
+ 
 1.1 Fundamentos de requisitos de software 
 - 1.1 Definição de um requisito de software
 - 1.2 Requisitos de produto e processo
@@ -48,22 +49,76 @@
 - 7.4 Rastreabilidade dos requisitos  
 - 7.5 Requisitos de medição
 
-1.8 Ferramentas de requisitos de software  
+1.8 Ferramentas de requisitos de software 
+ 
 - Matriz de tópicos ou material de referência
 
-2 - Design de Software  
+2 - Design de Software    
 
 2.1 Fundamentos de design de software  
+  
+- 1.1 Conceitos gerais de design  
+- 1.2 Contexto do design de software  
+- 1.3 Processo do design de software  
+- 1.4 Princípios do design de software  
+
 2.2 Pontos chaves no design de software  
+
+- 2.1 Concorrência  
+- 2.2 Controle e manejamento de eventos  
+- 2.3 Persistência de dados  
+- 2.4 Distribuição de componentes  
+- 2.5 Erro e manejamento de exceção e tolerância a falhas  
+- 2.6 Interação e apresentação  
+- 2.7 Segurança  
+
 2.3 Estrutura e arquitetura de software  
+
+- 3.1 Estruturas e pontos de vista arquiteturais  
+- 3.2 Estilos arquiteturais  
+- 3.3 Padrões de design   
+- 3.4 Decisões de design arquitetural  
+- 3.5 Famílias de programas e ferramentas de trabalho  
+
 2.4 Design de interface de usuário (UID)  
+
+- 4.1 Princípios gerais de design de interface de usuário  
+- 4.2 Considerações sobre design de interface de usuário  
+- 4.3 Modalidades de design de interação com o usuário  
+- 4.4 Apresentação do design de informação  
+- 4.5 Processo de design de interface de usuário  
+- 4.6 localização e internacionalização  
+- 4.7 metáforas e modelos conceituais  
+
 2.5 Análise e validação de design de software  
+
+- 5.1 Atributos de qualidade  
+- 5.2 Análise de qualidade e técnicas de avaliação  
+- 5.3 Medições  
+
 2.6 Notações de design de software  
+
+- 6.1 Descrições estruturais (Visão estática)  
+- 6.2 Descrições comportamentais (Visão dinâmica)  
+
 2.7 Estratégias e métodos de design de software  
-2.8 Ferramentas de design de software
+
+- 7.1 Estratégias gerais  
+- 7.2 Design orientado a função (estruturado)  
+- 7.3 Design orientado a objetos  
+- 7.4 Design centrado em estruturas de dados  
+- 7.5 Design baseado em componentes  
+- 7.6 Outros métodos  
+
+2.8 Ferramentas de design de software  
+
+- Matriz de tópicos ou material de referência  
 
 3 - Construção de software  
+
 3.1 Fundamentos de construção de software  
+
+
 3.2 Gerenciamento de construção  
 3.3 Considerações práticas  
 3.4 Tecnologias de construção  
