@@ -118,11 +118,56 @@
 
 3.1 Fundamentos de construção de software  
 
+- 1.1 Minimizando a complexidade  
+- 1.2 Antecipando mudanças  
+- 1.3 Construção para verificação  
+- 1.4 Reuso  
+- 1.5 Padrões em construção  
 
 3.2 Gerenciamento de construção  
+
+- 2.1 Construção em modelos de ciclo de vida  
+- 2.2 Planejamento de construção  
+- 2.3 Medidas de construção  
+
 3.3 Considerações práticas  
+
+- 3.1 Design de construção  
+- 3.2 Linguagens de construção  
+- 3.3 Codificação  
+- 3.4 Teste de construção  
+- 3.5 Construção para reuso  
+- 3.6 Construção com reuso  
+- 3.7 Qualidade de construção  
+- 3.8 Integração  
+
 3.4 Tecnologias de construção  
+
+- 4.1 API design e uso  
+- 4.2 Considerações sobre tempo de execução orientado a objetos  
+- 4.3 Parametrização e genericos  
+- 4.4 Asserções, design por contrato, programação defensiva  
+- 4.5 Manuseamento de erros, manuseamento de exceções, tolerância a falhas  
+- 4.6 Modelos executáveis  
+- 4.7 Técnicas de construção baseada em estado e dirigida à mesa  
+- 4.8 Configuração e internacionalização em tempo de execução  
+- 4.9 Processamento de entrada baseado em gramática  
+- 4.10 Princípios de concorrência  
+- 4.11 Middleware  
+- 4.12 Métodos de construção para software distribuído  
+- 4.13 Construindo sistemas heterogêneos  
+- 4.14 Análise de perfomance e balanceamento  
+- 4.15 Padrões de plataforma  
+- 4.16 Programação teste primeiro
+
 3.5 Ferramentas de construção de software  
+
+- 5.1 Ambientes de desenvolvimento  
+- 5.2 Construtores de GUI  
+- 5.3 Ferramentas de teste unitário  
+- 5.4 Recortes, análise de performance, e ferramentas de recorte  
+ 
+- Matriz de tópicos ou material de referência  
 
 4 - Teste de Software
 1. Fundamentos de Teste de Software
