@@ -4,28 +4,31 @@ Nesta página está contida a atividade supervisionada referente à Aula 5 do di
 
 # Refinamento da estratégia
 ## 1. Aplicação Web
-	A aplicação será acessível pelo browser (navegador de internet) que será responsável pela interpretação dos códigos que serão escritos utilizando HTML, CSS e JavaScript. A aplicação estará disponível através de um link específico e hospedada no servidor do GitHub pages, sendo provida pelo servidor HTTP do serviço mencionado.
+A aplicação será acessível pelo browser (navegador de internet) que será responsável pela interpretação dos códigos que serão escritos utilizando HTML, CSS e JavaScript. A aplicação estará disponível através de um link específico e hospedada no servidor do GitHub pages, sendo provida pelo servidor HTTP do serviço mencionado.
 
 ## 2. Tecnologias da aplicação
-	As tecnologias a serem empregadas neste projeto será o HTML, CSS e o JavaScript. Adicionalmente, serão instaladas bibliotecas e frameworks específicos para auxiliar na melhoria do desenvolvimento, usabilidade, experiência de usuário, responsividade, etc.
-	Entre as bibliotecas e frameworks que poderão vir a serem empregados no projeto estão: jQuery, BootStrap, Materialize, entre outras.
+As tecnologias a serem empregadas neste projeto será o HTML, CSS e o JavaScript. Adicionalmente, serão instaladas bibliotecas e frameworks específicos para auxiliar na melhoria do desenvolvimento, usabilidade, experiência de usuário, responsividade, etc.
+
+Entre as bibliotecas e frameworks que poderão vir a serem empregados no projeto estão: jQuery, BootStrap, Materialize, entre outras.
 
 ## 3. Link da aplicação
-	A aplicação será acessível por um navegador de internet através do seguinte link: https://brunovieiraandrade.github.io/integracao2017/
+A aplicação será acessível por um navegador de internet através do seguinte link: https://brunovieiraandrade.github.io/integracao2017/
 
 ## 4. Design e estilo do site
-	A estrutura do site será construída com a utilização da tecnologia HTML, enquanto que o design e padrões de cores será utilizado o CSS. Além disso, para lidar com efeitos e melhorias de experiência de usuário, será utilizado o JavaScript. Boa parte desse trabalho, será suprida por bibliotecas e frameworks tais como: Bootstrap e Materialize.
+A estrutura do site será construída com a utilização da tecnologia HTML, enquanto que o design e padrões de cores será utilizado o CSS. Além disso, para lidar com efeitos e melhorias de experiência de usuário, será utilizado o JavaScript. Boa parte desse trabalho, será suprida por bibliotecas e frameworks tais como: Bootstrap e Materialize.
 
 ## 5. Serviços remotos
-	Este projeto não inclui como proposta a utilização de quaisquer serviços remotos, exceto aqueles responsáveis pelo fornecimento de conteúdo, tais como: vídeo e imagens, como os serviços  Content Delivery Network (CDNs) e caso previamente aceitos pelo patrocinador do projeto.
+Este projeto não inclui como proposta a utilização de quaisquer serviços remotos, exceto aqueles responsáveis pelo fornecimento de conteúdo, tais como: vídeo e imagens, como os serviços  Content Delivery Network (CDNs) e caso previamente aceitos pelo patrocinador do projeto.
 
 ## 6. Download do Projeto Pedagógico do BES
-	A aplicação é referente ao projeto pedagógico do Bacharelado de Engenharia de Software (BES), onde estarão contidas as informações desse projeto. No entanto, também estará disponibilizado na página inicial, um botão permitindo que o usuário realize o download do Projeto Pedagógico para que este obtenha uma versão local do arquivo.
+A aplicação é referente ao projeto pedagógico do Bacharelado de Engenharia de Software (BES), onde estarão contidas as informações desse projeto. No entanto, também estará disponibilizado na página inicial, um botão permitindo que o usuário realize o download do Projeto Pedagógico para que este obtenha uma versão local do arquivo.
 
 ## 7. Conteúdo do site
-	O conteúdo da aplicação web terá como foco principal o Projeto Pedagógico do Bacharelado de Engenharia de Software, dividido em áreas que contemplem e estejam de acordo com o SWEBOK na versão 3.0. 
-	É importante frisar, que assim como o Projeto Pedagógico, o conteúdo do site também será estático e não deverá conter horário de aulas, turmas e similares.
-	Além disso, todo o conteúdo do Projeto Pedagógico deverá estar contido na aplicação web.
+O conteúdo da aplicação web terá como foco principal o Projeto Pedagógico do Bacharelado de Engenharia de Software, dividido em áreas que contemplem e estejam de acordo com o SWEBOK na versão 3.0. 
+
+É importante frisar, que assim como o Projeto Pedagógico, o conteúdo do site também será estático e não deverá conter horário de aulas, turmas e similares.
+
+Além disso, todo o conteúdo do Projeto Pedagógico deverá estar contido na aplicação web.
 
 ## 8. Conteúdos adicionais
-	Poderão ser utilizadas informações adicionais de fontes secundárias, desde que estas estejam relacionadas com a proposta do Projeto Pedagógico. Essas informações deverão ser úteis para o leitor, podendo por exemplo: facilitar a leitura do Projeto Pedagógico, auxiliar na compreensão do mesmo ou mesmo ampliar a quantidade de informações sobre uma determinada área do Projeto Pedagógico.
+Poderão ser utilizadas informações adicionais de fontes secundárias, desde que estas estejam relacionadas com a proposta do Projeto Pedagógico. Essas informações deverão ser úteis para o leitor, podendo por exemplo: facilitar a leitura do Projeto Pedagógico, auxiliar na compreensão do mesmo ou mesmo ampliar a quantidade de informações sobre uma determinada área do Projeto Pedagógico.
