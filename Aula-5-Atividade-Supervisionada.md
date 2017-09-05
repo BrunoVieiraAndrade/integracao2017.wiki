@@ -43,8 +43,8 @@ um menu (Layout ainda para definir). Abaixo segue uma divisão preliminar:
 **GRUPO 1**  
 1 – Contexto, 2 – Exposição de motivos, 3 - Objetivo  
  
-**GRUPO 2**
+**GRUPO 2**  
 4 - Expectativa da formação do profissional, 5 - Princípios norteadores  
  
-**GRUPO 3**
+**GRUPO 3**  
 7 - Política e gestão de estágio não obrigatório, 8 - Trabalho de conclusão do curso TCC, 9 - Integração, ensino, pesquisa e extensão  
