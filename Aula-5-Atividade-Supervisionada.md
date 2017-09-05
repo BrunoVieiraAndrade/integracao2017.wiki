@@ -41,8 +41,11 @@ Poderão ser usados vídeos que auxiliarão no melhor entendimento sobre o bacha
 Segue alguns links de vídeos relacionados ao bacharelado em Engenharia de Software:    
  https://www.youtube.com/watch?v=BfzrAIHGbDU   
 https://www.youtube.com/watch?v=Bvwl2mjA2S8   
-https://www.youtube.com/watch?v=DHVgEC1uuL4   
+https://www.youtube.com/watch?v=DHVgEC1uuL4     
 
+## 11. Navegar pela estrutura de cada disciplina  
+Será utilizado um recurso dinâmico que apresentará todas as disciplinas em forma de gráfico onde receberá a estrutura conforme o Projeto Pedagógico determina. Ao selecionar a disciplina desejada será possível navegar por toda a estrutura dessa disciplina, incluído:  ementa (composta por tópicos), bibliografia e condições mínimas e pré-requisitos existente com outra disciplina. A cada item selecionado da disciplina a aplicação mostrará o conteúdo do item selecionado, por exemplo, ao escolher o item ementa, deve ser apresentado toda a ementa da disciplina em forma de tópicos.      
+ 
 ## 12.  Localização de informação
 Para atender esse requisitos, a principio a aplicação utilizará JavaScript objects na forma de um dicionário do tipo (Key, value), onde a key é um padrão de uma expressão regular e o value é uma lista de disciplinas relacionadas com a chave em questão.    
 
