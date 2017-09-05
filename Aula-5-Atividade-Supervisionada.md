@@ -1,4 +1,4 @@
-
+![](https://github.com/BrunoVieiraAndrade/integracao2017/blob/master/Prototipos/Estrat%C3%A9gia%20preliminar.png)
 # Descrição
 Nesta página está contida a atividade supervisionada referente à Aula 5 do dia 29 de agosto de 2017. O propósito dessa atividade é de refinar as ideias da estratégia preliminar, tornando-a mais específica e menos vaga.
 
