@@ -58,3 +58,11 @@ um menu (Layout ainda para definir). Abaixo segue uma divisão preliminar:
 **GRUPO 6**  
 14 - Estrutura curricular, 15 - Disciplinas obrigatórias, 16 - Disciplinas optativas, 17 - Disciplinas específicas de engenharia de software  
 O nome de cada grupo assim como a validação dos seus componentes **será feita na próxima aula com todos os integrantes juntos.**  
+
+4 - As disciplinas serão apresentadas conforme fluxo sugerido no Projeto pedagógico para cara semestre.  
+5 - Quando clicar sobre o componente de uma disciplina será aberto outro componente com os detalhes dessa disciplina (Carga horária, Pré-requisitos, Núcleo, Período sugerido, Onde é oferecida, Se é obrigatória e a ementa). Na parte da ementa, caso o usuário selecione a ementa, cada tópico terá um link que ao clicar exibe o tópico ou os tópicos principais correspondentes no Swebok.  
+6 - Também acima das disciplinas (Próximo aos filtros), terá um campo de busca onde o usuário poderá digitar alguma palavra chave para filtrar as disciplinas que estão sendo exibidas.  
+  
+Biblioteca adotada:  
+Será utilizada a biblioteca D3.js Data Driven Documents, exatamente pela facilidade que ela oferece em manipular dados de forma gráfica. A ideia é conseguir converter o máximo do conteúdo do Projeto Pedagógico em componentes gráficos mais amigáveis e de fácil navegação.  
+
