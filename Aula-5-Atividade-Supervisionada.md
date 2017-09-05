@@ -47,4 +47,14 @@ um menu (Layout ainda para definir). Abaixo segue uma divisão preliminar:
 4 - Expectativa da formação do profissional, 5 - Princípios norteadores  
  
 **GRUPO 3**  
-7 - Política e gestão de estágio não obrigatório, 8 - Trabalho de conclusão do curso TCC, 9 - Integração, ensino, pesquisa e extensão  
+7 - Política e gestão de estágio não obrigatório, 8 - Trabalho de conclusão do curso TCC, 9 - Integração, ensino, pesquisa e extensão   
+
+**GRUPO 4**  
+6 - Núcleo docente estruturante (NDE), 10 - Avaliação do processo de ensino e aprendizagem, 11 - Avaliação do projeto de curso, 12 - Política de qualificação  
+ 
+**GRUPO 5**  
+13 - Requisitos legais e normativos  
+ 
+**GRUPO 6**  
+14 - Estrutura curricular, 15 - Disciplinas obrigatórias, 16 - Disciplinas optativas, 17 - Disciplinas específicas de engenharia de software  
+O nome de cada grupo assim como a validação dos seus componentes **será feita na próxima aula com todos os integrantes juntos.**  
