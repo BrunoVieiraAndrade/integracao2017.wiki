@@ -32,3 +32,19 @@ Além disso, todo o conteúdo do Projeto Pedagógico deverá estar contido na ap
 
 ## 8. Conteúdos adicionais
 Poderão ser utilizadas informações adicionais de fontes secundárias, desde que estas estejam relacionadas com a proposta do Projeto Pedagógico. Essas informações deverão ser úteis para o leitor, podendo por exemplo: facilitar a leitura do Projeto Pedagógico, auxiliar na compreensão do mesmo ou mesmo ampliar a quantidade de informações sobre uma determinada área do Projeto Pedagógico.
+
+# Estratégia Preliminar de Interface com Usuário  
+
+Conforme requisitos, todo o conteúdo do Projeto Pedagógico deve estar disponível na aplicação WEB que será construída.  
+Um dos grandes desafios é conseguir apresentar esse conteúdo de forma simples e “fácil de consumir” (É o objetivo do projeto).  
+
+O documento é bastante extenso e primeiramente a ideia é dividir todo o conteúdo em grupos menores que serão aninhados em  
+um menu (Layout ainda para definir). Abaixo segue uma divisão preliminar:  
+**GRUPO 1**  
+1 – Contexto, 2 – Exposição de motivos, 3 - Objetivo  
+ 
+**GRUPO 2**
+4 - Expectativa da formação do profissional, 5 - Princípios norteadores  
+ 
+**GRUPO 3**
+7 - Política e gestão de estágio não obrigatório, 8 - Trabalho de conclusão do curso TCC, 9 - Integração, ensino, pesquisa e extensão  
