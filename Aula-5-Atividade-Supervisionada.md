@@ -31,7 +31,21 @@ O conteúdo da aplicação web terá como foco principal o Projeto Pedagógico d
 Além disso, todo o conteúdo do Projeto Pedagógico deverá estar contido na aplicação web.
 
 ## 8. Conteúdos adicionais
-Poderão ser utilizadas informações adicionais de fontes secundárias, desde que estas estejam relacionadas com a proposta do Projeto Pedagógico. Essas informações deverão ser úteis para o leitor, podendo por exemplo: facilitar a leitura do Projeto Pedagógico, auxiliar na compreensão do mesmo ou mesmo ampliar a quantidade de informações sobre uma determinada área do Projeto Pedagógico.
+Poderão ser utilizadas informações adicionais de fontes secundárias, desde que estas estejam relacionadas com a proposta do Projeto Pedagógico. Essas informações deverão ser úteis para o leitor, podendo por exemplo: facilitar a leitura do Projeto Pedagógico, auxiliar na compreensão do mesmo ou mesmo ampliar a quantidade de informações sobre uma determinada área do Projeto Pedagógico.   
+
+## 9. Recursos visuais e dinâmicos  
+Será utilizada a biblioteca D3.js Data Driven Documents, exatamente pela facilidade que ela oferece em manipular dados de forma gráfica. A ideia é conseguir converter o máximo do conteúdo do Projeto Pedagógico em componentes gráficos mais amigáveis e de fácil navegação.  
+
+## 10. Vídeos e/ou áudios    
+Poderão ser usados vídeos que auxiliarão no melhor entendimento sobre o bacharelado em Engenharia de Software que foram produzidos pelo programa (Faz o Quê) transmitido pela  tv UFG.   
+Segue alguns links de vídeos relacionados ao bacharelado em Engenharia de Software:    
+ https://www.youtube.com/watch?v=BfzrAIHGbDU   
+https://www.youtube.com/watch?v=Bvwl2mjA2S8   
+https://www.youtube.com/watch?v=DHVgEC1uuL4   
+
+## 12.  Localização de informação
+Para atender esse requisitos, a principio a aplicação utilizará JavaScript objects na forma de um dicionário do tipo (Key, value), onde a key é um padrão de uma expressão regular e o value é uma lista de disciplinas relacionadas com a chave em questão.    
+
 
 # Estratégia Preliminar de Interface com Usuário  
 
