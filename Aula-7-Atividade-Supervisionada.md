@@ -59,3 +59,9 @@ O sprint terá duração padrão de 1 semana, podendo ser expandido ou reduzido 
 	O Sprint Planning Day como comumente é realizado no Scrum, não será realizado neste projeto, devido ao entendimento de que uma revisão semanal com os integrantes reunidos em sala de aula, serão suficientes para atender as necessidades deste projeto.
 
 # Cronograma
+Esta seção tem por finalidade definir as datas e os entregáveis do projeto. Os entregáveis mencionados aqui estarão no repositório da disciplina no github.
+
+12/09/2017 - Publicação do presente documento.
+19/09/2017 - Versão inicial do modelo de interface contemplando as seções de “Apresentação” e “Contexto”, do modelo de dados adotado para o projeto; Uma arquitetura inicial da aplicação e definição dos componentes da aplicação e a comunicação entre eles; Dados estruturados da seção de “Apresentação” e “Contexto”.
+
+26/09/2017 - Modelo de interface de apresentação da seção de disciplinas. Dados estruturados da seção de disciplinas; Implementação do componente da seção de “Apresentação” e “Contexto”.
