@@ -6,19 +6,20 @@
 **Regex** regex[] (o(s) regex(s) são ocultos ao usuário)  
 **int** Período  
 **int** Carga Horária  
-**Tipo** tipo  
+**TipoDeMatéria** tipo  
 **Boolean** Obrigatória  
 **Unidade** unidade  
-**Pré-Requisitos** pré-requisitos[]  
-**Tópicos da Ementa** tópicos[]  
-**Bibliografia** livros[]  
+**Disciplina** pré-requisitos[]  
+**Tópico da Ementa** tópicos[]  
+**Livro** bibliografia[]  
 
 ## Regex
 **String** expressão  
 **Regex** regexesRelacionados[] (possível implementação)
 
-## Tipo  
-**String** Tipo ID (NC, NE, NL)  
+## TipoDeMatéria  
+**String** Tipo_ID (NC, NE, NL)  
+**String** Tipo_Nome (Núcleo Comum, Núcleo Específico, Núcleo Livre)  
 **String** Descrição (Descrição de como funciona o tipo de disciplina específico)  
 
 ## Unidade  
@@ -26,9 +27,6 @@
 **String** Nome(Instituto de informática, etc)  
 **String** Descrição  
 **String** Website  
-
-## Pré-Requisitos
-**Disciplinas** disciplinas[]  
 
 ## Tópico da Ementa
 **String** Nome  
@@ -43,7 +41,7 @@
 **String** Autor  
 **String** Editora (Opcional)  
 **int** Ano (Talvez Opcional)  
-**int** Edição (Talvez Opcional  
+**int** Edição (Talvez Opcional)  
 
 
 
