@@ -1,6 +1,14 @@
 # Descrição
 Planejamento preliminar do plano de projeto para execução das etapas de desenvolvimento do software requerido na disciplina.
 # Papéis e Responsabilidades
+**Alexandre Lara - Designer Gráfico:**
+
+Desenvolver protótipo da aplicação. Definir layouts, cores, fonte, animações, ícones, etc. Revisão visual do site para adequação às necessidades de responsividade e acessibilidade com o auxílio de recursos fornecidos pelos desenvolvedores. 
+
+**Bruno Andrade - Designer Gráfico:**
+
+Desenvolver protótipo da aplicação. Definir layouts, cores, fonte, animações, ícones, etc. Revisão visual do site para adequação às necessidades de responsividade e acessibilidade com o auxílio de recursos fornecidos pelos desenvolvedores. 
+
 # Ferramentas
 ### Github  
 Um repositório de controle de versão na web usado para hospedar o código do software em desenvolvimento.  
