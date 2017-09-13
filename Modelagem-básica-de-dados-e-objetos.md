@@ -31,10 +31,7 @@
 ## Tópico da Ementa
 **String** Nome  
 **String** Descrição  
-**Tópicos do Swebok** tópicosRelacionados[]  
-
-## Bibliografia
-**Livro** livros[]
+**Tópico do Swebok** tópicosRelacionados[]  
 
 ## Livro
 **String** Título  
@@ -42,6 +39,21 @@
 **String** Editora (Opcional)  
 **int** Ano (Talvez Opcional)  
 **int** Edição (Talvez Opcional)  
+
+## Capítulo do Swebok  
+**String** nome  
+**String** descrição básica  
+**Tópico do Swebok** tópicos do swebok[]  
+
+## Tópico do Swebok  
+**String** nome  
+**String** descrição básica  
+**Sub-Tópico do Swebok** sub-tópicos[]  
+
+## Sub-Tópico do Swebok  
+**String** nome  
+**String** descrição básica  
+**String** descrição do tópico completa, ou seja, todo o texto do tópico  
 
 
 
