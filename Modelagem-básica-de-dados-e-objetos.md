@@ -1,34 +1,34 @@
---Objetos em negrito, atributos do objeto em texto normal  
+--Objetos em caixa alta (h2), tipo do objeto em negrito, atributos e comentários texto normal
 
 
-**Disciplina**  
-String Nome  
-Regex regex[] (o(s) regex(s) são ocultos ao usuário)
-int Período  
-int Carga Horária  
-String[2] Tipo  
-Boolean Obrigatória  
-Unidade unidade
-Pré-Requisitos pré-requisitos[]  
-Tópicos da Ementa tópicos[]  
-Bibliografia  
+## Disciplina  
+**String** Nome  
+**Regex** regex[] (o(s) regex(s) são ocultos ao usuário)  
+**int** Período  
+**int** Carga Horária  
+**String[2]** Tipo  
+**Boolean** Obrigatória  
+**Unidade** unidade  
+**Pré-Requisitos** pré-requisitos[]  
+**Tópicos da Ementa** tópicos[]  
+**Bibliografia** livros[]  
 
 
 
-**Tipo**
-String Tipo ID (NC, NE, NL)
-String Descrição (Descrição de como funciona o tipo de disciplina específico)
+## Tipo  
+**String** Tipo ID (NC, NE, NL)  
+**String** Descrição (Descrição de como funciona o tipo de disciplina específico)  
 
-**Unidade**
-String Abreviação(INF, IME, etc)
-String Nome(Instituto de informática, etc)
-String Descrição
-String Website
+## Unidade  
+**String** Abreviação(INF, IME, etc)  
+**String** Nome(Instituto de informática, etc)  
+**String** Descrição  
+**String** Website  
 
-**Pré-Requisitos**
-Disciplinas[]
+## **Pré-Requisitos**  
+Disciplinas[]  
 
-**Tópico da Ementa**  
+## **Tópico da Ementa**  
 Nome  
 Descrição  
 Tópicos do Swebok relacionados[]  
