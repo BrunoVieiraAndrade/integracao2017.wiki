@@ -9,6 +9,23 @@ Desenvolver protótipo da aplicação. Definir layouts, cores, fonte, animaçõe
 
 Desenvolver protótipo da aplicação. Definir layouts, cores, fonte, animações, ícones, etc. Revisão visual do site para adequação às necessidades de responsividade e acessibilidade com o auxílio de recursos fornecidos pelos desenvolvedores. 
 
+**Everton José - Desenvolvedor:**  
+
+Assumir a responsabilidade de desenvolvimento, definindo a arquitetura inicial ou esqueleto da aplicação em relação ao código-fonte de forma genérica que possa re-aproveitada no desenvolvimento da aplicação como um todo.
+
+**Fernando Henrique - Analista de Dados:**  
+
+Tem a responsabilidade de extrair os dados do Projeto Pedagógico do Curso, que estão em formato PDF, para uma estrutura de dados mais facilmente consumível e manipulável pela aplicação.
+
+**Guilherme Ferreira - Desenvolvedor:**  
+
+Assumir a responsabilidade de desenvolvimento, definindo a arquitetura inicial ou esqueleto da aplicação em relação ao código-fonte de forma genérica que possa re-aproveitada no desenvolvimento da aplicação como um todo.
+
+**Christiano Teixeira - Analista de Dados:**  
+
+Tem a responsabilidade de extrair os dados do Projeto Pedagógico do Curso, que estão em formato PDF, para uma estrutura de dados mais facilmente consumível e manipulável pela aplicação.
+
+
 # Ferramentas  
 
 ### Github  
