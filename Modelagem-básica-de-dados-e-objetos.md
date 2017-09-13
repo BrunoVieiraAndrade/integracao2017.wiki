@@ -14,7 +14,7 @@
 **Bibliografia** livros[]  
 
 ## Regex
-**String** expressão
+**String** expressão  
 **Regex** regexesRelacionados[] (possível implementação)
 
 ## Tipo  
