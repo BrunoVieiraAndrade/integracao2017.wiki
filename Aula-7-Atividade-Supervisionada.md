@@ -23,4 +23,9 @@ Uma ferramenta que fornece uma interface gráfica para repositórios Git com sup
 Ambiente de Desenvolvimento Integrado (IDE) voltado para web com suporte a diversas tecnologias como JavaScript, HTML, CSS.   
 
 # Metodologia
+O projeto será desenvolvido através de uma metodologia iterativa e incremental de desenvolvimento, que será baseada no Scrum (com adaptações necessárias de acordo com a necessidade do projeto).
+Cada membro da equipe terá seu papel e responsabilidades definidas, sendo que estas poderão se alterar à medida que o projeto vai sendo executado e as diferentes áreas necessitarem de maior força de trabalho. 
+O sprint terá duração padrão de 1 semana, podendo ser expandido ou reduzido conforme o projeto se desenvolve. Após o término de sprint, será realizado um Sprint Review para validação e entendimento da situação momentânea do projeto por parte dos integrantes do grupo. Ao final de cada sprint, também haverá entrega parcial dos artefatos do projeto.
+	O Sprint Planning Day como comumente é realizado no Scrum, não será realizado neste projeto, devido ao entendimento de que uma revisão semanal com os integrantes reunidos em sala de aula, serão suficientes para atender as necessidades deste projeto.
+
 # Cronograma
