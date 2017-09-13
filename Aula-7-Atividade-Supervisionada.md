@@ -9,7 +9,8 @@ Desenvolver protótipo da aplicação. Definir layouts, cores, fonte, animaçõe
 
 Desenvolver protótipo da aplicação. Definir layouts, cores, fonte, animações, ícones, etc. Revisão visual do site para adequação às necessidades de responsividade e acessibilidade com o auxílio de recursos fornecidos pelos desenvolvedores. 
 
-# Ferramentas
+# Ferramentas  
+
 ### Github  
 Um repositório de controle de versão na web usado para hospedar o código do software em desenvolvimento.  
 
