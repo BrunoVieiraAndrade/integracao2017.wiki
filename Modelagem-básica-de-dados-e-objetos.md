@@ -39,11 +39,11 @@
 **Livro** livros[]
 
 ## Livro
-**String** Título
-**String** Autor
-**String** Editora (Opcional)
-**int** Ano (Talvez Opcional)
-**int** Edição (Talvez Opcional
+**String** Título  
+**String** Autor  
+**String** Editora (Opcional)  
+**int** Ano (Talvez Opcional)  
+**int** Edição (Talvez Opcional  
 
 
 
