@@ -13,7 +13,9 @@
 **Tópicos da Ementa** tópicos[]  
 **Bibliografia** livros[]  
 
-
+## Regex
+**String** expressão
+**Regex** regexesRelacionados[] (possível implementação)
 
 ## Tipo  
 **String** Tipo ID (NC, NE, NL)  
