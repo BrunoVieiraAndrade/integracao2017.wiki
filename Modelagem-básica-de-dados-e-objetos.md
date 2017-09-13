@@ -26,7 +26,7 @@
 **String** Abreviação(INF, IME, etc)  
 **String** Nome(Instituto de informática, etc)  
 **String** Descrição  
-**String** Website  
+**String** Website  (Opcional, caso exista)  
 
 ## Tópico da Ementa
 **String** Nome  
