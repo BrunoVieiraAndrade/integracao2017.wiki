@@ -27,12 +27,23 @@
 **String** Descrição  
 **String** Website  
 
-## **Pré-Requisitos**  
+## Pré-Requisitos
 **Disciplinas** disciplinas[]  
 
-## **Tópico da Ementa**  
+## Tópico da Ementa
 **String** Nome  
 **String** Descrição  
 **Tópicos do Swebok** tópicosRelacionados[]  
+
+## Bibliografia
+**Livro** livros[]
+
+## Livro
+**String** Título
+**String** Autor
+**String** Editora (Opcional)
+**int** Ano (Talvez Opcional)
+**int** Edição (Talvez Opcional
+
 
 
