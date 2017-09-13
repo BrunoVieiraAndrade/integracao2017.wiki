@@ -2,17 +2,35 @@
 
 
 **Disciplina**  
-Nome  
-Período  
-Carga Horária  
-Tipo  
-Obrigatória  
-Unidade  
-Pré-Requisitos[]  
-Tópicos da Ementa[]  
+String Nome  
+Regex regex[] (o(s) regex(s) são ocultos ao usuário)
+int Período  
+int Carga Horária  
+String[2] Tipo  
+Boolean Obrigatória  
+Unidade unidade
+Pré-Requisitos pré-requisitos[]  
+Tópicos da Ementa tópicos[]  
 Bibliografia  
 
-**Tópico de Ementa**  
+
+
+**Tipo**
+String Tipo ID (NC, NE, NL)
+String Descrição (Descrição de como funciona o tipo de disciplina específico)
+
+**Unidade**
+String Abreviação(INF, IME, etc)
+String Nome(Instituto de informática, etc)
+String Descrição
+String Website
+
+**Pré-Requisitos**
+Disciplinas[]
+
+**Tópico da Ementa**  
 Nome  
 Descrição  
 Tópicos do Swebok relacionados[]  
+
+
