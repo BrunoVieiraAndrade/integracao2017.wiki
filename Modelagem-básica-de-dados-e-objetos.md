@@ -6,7 +6,7 @@
 **Regex** regex[] (o(s) regex(s) são ocultos ao usuário)  
 **int** Período  
 **int** Carga Horária  
-**String[2]** Tipo  
+**Tipo** tipo  
 **Boolean** Obrigatória  
 **Unidade** unidade  
 **Pré-Requisitos** pré-requisitos[]  
@@ -26,11 +26,11 @@
 **String** Website  
 
 ## **Pré-Requisitos**  
-Disciplinas[]  
+**Disciplinas** disciplinas[]  
 
 ## **Tópico da Ementa**  
-Nome  
-Descrição  
-Tópicos do Swebok relacionados[]  
+**String** Nome  
+**String** Descrição  
+**Tópicos do Swebok** tópicosRelacionados[]  
 
 
