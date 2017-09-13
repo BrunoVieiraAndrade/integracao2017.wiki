@@ -40,6 +40,18 @@ Uma ferramenta que fornece uma interface gráfica para repositórios Git com sup
 ### WebStorm  
 Ambiente de Desenvolvimento Integrado (IDE) voltado para web com suporte a diversas tecnologias como JavaScript, HTML, CSS.   
 
+### Visual Studio Code
+Editor de texto voltado para codificação com suporte a diversas tecnologias como JavaScript, HTML, CSS. Utilizado neste projeto como alternativa para o WebStorm.
+
+### jQuery
+Biblioteca JavaScript para simplificar o processo de desenvolvimento com JavaScript.
+
+### Materialize
+Framework CSS moderno e responsivo baseado nos princípios do Material Design da Google.
+
+### Bootstrap
+Biblioteca de HTML, CSS e JavaScript voltado para o desenvolvimento de projetos responsivos e com suporte a dispositivos móveis.
+
 # Metodologia
 O projeto será desenvolvido através de uma metodologia iterativa e incremental de desenvolvimento, que será baseada no Scrum (com adaptações necessárias de acordo com a necessidade do projeto).
 Cada membro da equipe terá seu papel e responsabilidades definidas, sendo que estas poderão se alterar à medida que o projeto vai sendo executado e as diferentes áreas necessitarem de maior força de trabalho. 
