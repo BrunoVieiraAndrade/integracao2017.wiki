@@ -25,6 +25,6 @@ Houve um trabalho realizado para alteração da interface inicial que havia sido
 ## Implementação
 Um progresso inicial foi realizado em relação a implementação da solução por meio da inclusão de scripts.
 
-### Tarefas
+### Tarefas realizadas
 - Prova de conceito para consumo de JSON em JavaScript.
 - Prova de conceito para construir HTML dinamicamente com JavaScript.
