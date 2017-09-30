@@ -2,6 +2,7 @@
 Planejamento preliminar do plano de projeto para execução das etapas de desenvolvimento do software requerido na disciplina.
 # Papéis e Responsabilidades
 **Alexandre Lara - Analista de Dados, Designer Gráfico e Desenvolvedor:**
+
 Tem a responsabilidade de extrair os dados do Projeto Pedagógico do Curso, que estão em formato PDF, para uma estrutura de dados mais facilmente consumível e manipulável pela aplicação.
 
 Desenvolver protótipo da aplicação. Definir layouts, cores, fonte, animações, ícones, etc. Revisão visual do site para adequação às necessidades de responsividade e acessibilidade com o auxílio de recursos fornecidos pelos desenvolvedores.
