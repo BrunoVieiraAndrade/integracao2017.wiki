@@ -40,4 +40,4 @@ Como proposta para resolver este problema, pode-se tornar os sinônimos mais din
 * Após o passo 4, caso o passo opcional descrito acima tenha sido adotado, pode-se olhar no cache local se já contém a palavra lá e assim evitar requisições de novos sinônimos do site externo.
 
 ### Conclusão
-Esta nova estratégia propiciaria uma estratégia de busca mais dinâmica, com um cache local que evitaria novas requisições e adicionaria termos mais relacionados com as buscas sendo realizadas (esta busca teria um melhor resultado se a busca fosse usada com termos realmente relacionados ao tema), além disso, reduziria o esforço para busca pela biblioteca Fuse.js
+Esta nova estratégia propiciaria uma estratégia de busca mais dinâmica, com um cache local que evitaria novas requisições e adicionaria termos mais relacionados com as buscas sendo realizadas (supondo que os usuários utilizassem termos mais relacionados ao projeto pedagógico e SWEBOK), além disso, reduziria o esforço da busca realizada pelo Fuse.js, reduziria o peso nos JSONs e otimizaria a performance de toda a aplicação.
