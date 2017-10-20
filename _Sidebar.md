@@ -7,7 +7,9 @@
 
 * [Cronograma](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Cronograma)
 
-* [Estratégia de Busca](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Estratégia-de-Busca)
+* [Estratégia de Busca 1](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Estratégia-de-Busca)
+
+* [Estratégia de Busca 2](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Estratégia-de-Busca-2)
 
 * [Grupos de Informação](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Grupos-de-informação)
 
