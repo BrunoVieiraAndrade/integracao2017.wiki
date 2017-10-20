@@ -15,6 +15,8 @@
 
 ---
 ## Atividades
+* [Dúvidas Plano - (duvidas plano)](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/duvidas-plano)
+
 * [Aula 2 - Atividade Supervisionada](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Aula-2---Atividade-Supervisionada)
 
 * [Aula 3 - Atividade Supervisionada](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Áreas-de-conhecimento-do-SWEBOK-e-seus-tópicos(Atividade-supervisionada-aula3))
@@ -22,5 +24,7 @@
 * [Aula 4 - Atividade Supervisionada](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Aula-4---Atividade-supervisionada)
 
 * [Aula 5 - Atividade Supervisionada](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Aula-5-Atividade-Supervisionada)
+
+* [Aula 6 - Avaliação do Projeto 26/09/2017 (avaliacao20170926)](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/avaliacao20170926)
 
 * [Aula 7 - Atividade Supervisionada](https://github.com/BrunoVieiraAndrade/integracao2017/wiki/Aula-7-Atividade-Supervisionada)
