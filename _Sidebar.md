@@ -1,4 +1,4 @@
-![imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/logo.png)
+![imagens](https://i.imgur.com/fI9OLhe.png)
 * [Home](https://github.com/BrunoVieiraAndrade/integracao2017/wiki)
 * [Link do Projeto](https://presencanaweb.surge.sh)
 ---
