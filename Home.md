@@ -11,6 +11,9 @@ Acesse o menu lateral para navegar entre as páginas dessa wiki.
 | Nome | E-mail | Git |
 |------|--------|-----|
 |Alexandre José Messias de Lara | thealexandrelara@gmail.com | [@thealexandrelara](https://github.com/thealexandrelara) e [@alexandrejmlara](https://github.com/alexandrejmlara) |
+| Nome | E-mail | Git |
+|------|--------|-----|
+|Christiano Teixeira de Matos | christianotx@gmail.com | [@christinotx](https://github.com/christianotx)|
 
 ## Patrocinador
 
