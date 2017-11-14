@@ -11,7 +11,8 @@ Acesse o menu lateral para navegar entre as páginas dessa wiki.
 | Nome | E-mail | Git |
 |------|--------|-----|
 |Alexandre José Messias de Lara | thealexandrelara@gmail.com | [@thealexandrelara](https://github.com/thealexandrelara) e [@alexandrejmlara](https://github.com/alexandrejmlara) |
-|Bruno Vieira Andrade | brunoandrade.inf@gmail.com | [@BrunoVieiraAndrade](https://github.com/BrunoVieiraAndrade)|
+|Bruno Vieira Andrade | brunoandrade.inf@gmail.com | [@BrunoVieiraAndrade](https://github.com/BrunoVieiraAndrade) e
+[@brunoandradetotvs](https://github.com/brunoandradetotvs) |
 |Christiano Teixeira de Matos | christianotx@gmail.com | [@christianotx](https://github.com/christianotx)|
 
 ## Patrocinador
