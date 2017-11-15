@@ -15,6 +15,7 @@ Acesse o menu lateral para navegar entre as páginas dessa wiki.
 |Christiano Teixeira de Matos | christianotx@gmail.com | [@christianotx](https://github.com/christianotx)|
 |Everton José dos Santos|  | [@evertongyn](https://github.com/evertongyn) |
 |Fernando Henrique Coimbra Afonso | fernandoeq@live.com | [@goias5](https://github.com/goias5) e [@goias6](https://github.com/goias6) |
+|Guilherme Ferreira Caixeta | caixetag@gmail.com | [@guicaixeta](https://github.com/guicaixeta) |
 
 
 ## Patrocinador
