@@ -13,7 +13,7 @@ Acesse o menu lateral para navegar entre as páginas dessa wiki.
 |Alexandre José Messias de Lara | thealexandrelara@gmail.com | [@thealexandrelara](https://github.com/thealexandrelara) e [@alexandrejmlara](https://github.com/alexandrejmlara) |
 |Bruno Vieira Andrade | brunoandrade.inf@gmail.com | [@BrunoVieiraAndrade](https://github.com/BrunoVieiraAndrade) e [@brunoandradetotvs](https://github.com/brunoandradetotvs) |
 |Christiano Teixeira de Matos | christianotx@gmail.com | [@christianotx](https://github.com/christianotx)|
-|Everton José dos Santos|  | [@evertongyn](https://github.com/evertongyn) |
+|Everton José dos Santos| evertongyn-tst@hotmail.com | [@evertongyn](https://github.com/evertongyn) |
 |Fernando Henrique Coimbra Afonso | fernandoeq@live.com | [@goias5](https://github.com/goias5) e [@goias6](https://github.com/goias6) |
 |Guilherme Ferreira Caixeta | caixetag@gmail.com | [@guicaixeta](https://github.com/guicaixeta) |
 
